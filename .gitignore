@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.egg-info/
+env/
+emotion_env/
+
+# Dataset
+dataset/
+
+# Model weights (optional, can be added later if small)
+models/
+
+# macOS
+.DS_Store
+
+# IDE files
+.vscode/
